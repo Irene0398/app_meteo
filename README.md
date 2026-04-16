@@ -1,4 +1,4 @@
-# Weather App (Open-Meteo API)
+# Meteo Smart App
 
 ## Project Overview
 
